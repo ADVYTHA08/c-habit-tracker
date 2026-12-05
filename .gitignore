@@ -1,0 +1,12 @@
+
+# Executable files
+*.exe
+
+# Object files
+*.o
+
+# Personal habit data
+habits.txt
+
+# Temporary files
+*.tmp
